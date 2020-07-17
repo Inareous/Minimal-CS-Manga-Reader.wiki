@@ -1,0 +1,20 @@
+** Hotkey Table
+
+| *Hotkey* | *Action* | 
+| Insert | Go to previous chapter | 
+| Delete | Go to next chapter | 
+| [ | Decrease zoom by 10% | 
+| ] | Increase zoom by 10% | 
+| F5 | Enter/escape fullscreen mode | 
+| F1 | Add bookmark | 
+| F2 | Open Bookmarks | 
+| ↑ | Move scroll up 1/10th of your screen| 
+| ↓ | Move scroll down 1/10th of your screen| 
+| ← | Move scroll up 4/5th of your screen| 
+| → | Move scroll down 4/5th of your screen|
+| Page Up | Move scroll up 4/5th of your screen| 
+| Page Down | Move scroll down 4/5th of your screen| 
+| Home | Move to top | 
+| End | Move to bottom | 
+| Ctrl + O | Open Folder | 
+| Ctrl + W | Close currently opened folder | 
